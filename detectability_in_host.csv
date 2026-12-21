@@ -1,0 +1,44 @@
+group,organism,tryptic_peptides,host_free,pct_host_free,proteins_with_peptides,proteins_detectable,pct_proteins_detectable
+bacteria,Parvimonas micra,23442,20109,85.8,1416,1415,99.9
+bacteria,Fusobacterium nucleatum,33313,28665,86.0,1962,1961,99.9
+bacteria,Peptostreptococcus anaerobius,31336,27154,86.7,1869,1867,99.9
+bacteria,Clostridioides difficile,73823,64372,87.2,11074,11067,99.9
+bacteria,Treponema denticola,44291,38673,87.3,2748,2743,99.8
+bacteria,Helicobacter pylori,34481,30130,87.4,3051,3045,99.8
+bacteria,Tannerella forsythia,49925,44000,88.1,2967,2960,99.9
+bacteria,Porphyromonas gingivalis,39469,34810,88.2,3871,3869,99.9
+bacteria,Ruminococcus bromii,60742,53596,88.2,4207,4199,99.8
+bacteria,Akkermansia muciniphila,37968,33520,88.3,2136,2134,99.9
+bacteria,Streptococcus mutans,28561,25225,88.3,1945,1943,99.9
+bacteria,Segatella copri,87489,77358,88.4,8362,8349,99.8
+bacteria,Bacteroides fragilis,78261,69327,88.6,4231,4228,99.9
+bacteria,Phocaeicola vulgatus,93948,83205,88.6,7962,7955,99.9
+bacteria,Streptococcus gordonii,30922,27435,88.7,2045,2044,100.0
+bacteria,Chlamydia trachomatis,16448,14607,88.8,1808,1805,99.8
+bacteria,Enterococcus faecalis,51563,45768,88.8,5797,5790,99.9
+bacteria,Streptococcus gallolyticus,33078,29361,88.8,2307,2304,99.9
+bacteria,Faecalibacterium prausnitzii,54580,48530,88.9,5555,5546,99.8
+bacteria,Pseudomonas aeruginosa,105655,94164,89.1,11431,11426,100.0
+bacteria,Klebsiella pneumoniae,122746,109681,89.4,28738,28718,99.9
+bacteria,Escherichia coli,156516,140636,89.9,43261,43212,99.9
+bacteria,Salmonella enterica,135337,121821,90.0,34581,34550,99.9
+viruses,Merkel cell polyomavirus,76,65,85.5,4,4,100.0
+viruses,HPV51,99,86,86.9,8,8,100.0
+viruses,HPV16,100,87,87.0,9,9,100.0
+viruses,HIV-1,640,558,87.2,46,46,100.0
+viruses,HPV39,94,82,87.2,9,9,100.0
+viruses,MMTV,188,164,87.2,15,15,100.0
+viruses,HPV31,103,90,87.4,9,9,100.0
+viruses,HPV52,94,83,88.3,6,6,100.0
+viruses,HPV35,96,85,88.5,6,6,100.0
+viruses,HPV45,97,86,88.7,6,6,100.0
+viruses,HPV58,101,90,89.1,9,9,100.0
+viruses,HPV33,94,84,89.4,9,9,100.0
+viruses,Epstein-Barr virus,1977,1771,89.6,171,171,100.0
+viruses,KSHV (HHV-8),1759,1596,90.7,85,85,100.0
+viruses,HTLV-1,123,112,91.1,9,9,100.0
+viruses,HPV18,102,94,92.2,8,8,100.0
+viruses,HPV59,98,91,92.9,7,7,100.0
+viruses,HPV56,65,61,93.8,5,5,100.0
+viruses,Hepatitis B virus,598,566,94.6,74,74,100.0
+viruses,Hepatitis C virus,1234,1171,94.9,14,14,100.0

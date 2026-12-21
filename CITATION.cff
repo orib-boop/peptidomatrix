@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use PeptidoMatrix, please cite this software and the accompanying paper."
+title: "PeptidoMatrix: a cross-species unique-peptide atlas and search engine"
+abstract: >-
+  Databases and a search engine giving, for every peptide of length 4-8, the number of
+  genes or proteins containing it in the human and mouse proteomes, in 23 cancer-associated
+  bacterial species and in 20 oncogenic virus types, including mouse mammary tumour virus.
+  Two mouse databases are provided: one built from Swiss-Prot only, and one from the full
+  reference proteome including TrEMBL. Built from UniProt release 2026_04.
+type: software
+authors:
+  - given-names: Oriya
+    family-names: Demlich
+    affiliation: "Jerusalem College of Technology (Lev Academic Center), Jerusalem, Israel"
+  - given-names: Ori
+    family-names: Braitbard
+    affiliation: "Jerusalem College of Technology (Lev Academic Center), Jerusalem, Israel"
+license: MIT
+repository-code: "https://github.com/orib-boop/peptidomatrix"
+keywords:
+  - proteomics
+  - unique peptides
+  - proteotypic peptides
+  - mass spectrometry
+  - tumour microbiome
+  - mouse mammary tumour virus
+version: "1.0.0"
+date-released: "2026-12-21"
+references:
+  - type: database
+    title: "UniProt Knowledgebase, release 2026_04"
+    url: "https://www.uniprot.org/"

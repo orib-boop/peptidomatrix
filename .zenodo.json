@@ -1,0 +1,24 @@
+{
+  "title": "PeptidoMatrix: a cross-species unique-peptide atlas and search engine",
+  "upload_type": "software",
+  "license": "mit",
+  "description": "<p>Databases and a search engine giving, for every peptide of length 4 to 8, the number of genes or proteins that contain it in the human and mouse proteomes, in 23 cancer-associated bacterial species and in 20 oncogenic virus types, including mouse mammary tumour virus. Built from UniProt release 2026_04 (109 proteomes; see manifest.csv).</p><p>Two mouse databases are provided: one built from Swiss-Prot only, and one from the full reference proteome including TrEMBL. Because a reference proteome is not the whole of UniProt, peptides from entries that UniProt excludes from a reference proteome are reported as absent; this is a property of the underlying proteome selection, not of the search.</p><p>The deposit includes the build script, the search engine (web interface and command line), the per-organism uniqueness tables, and the add-on FASTA for searching raw mass-spectrometry files against the microbial and viral proteomes.</p><p>The bacterial database is split across two files, bacteria_sqlite.zip.part0 and bacteria_sqlite.zip.part1, which must be concatenated in order before unzipping. SHA256SUMS.txt and SHA256SUMS_mouse_full.txt give the checksums of the uploaded archives.</p>",
+  "creators": [
+    {"name": "Demlich, Oriya", "affiliation": "Jerusalem College of Technology (Lev Academic Center), Jerusalem, Israel"},
+    {"name": "Braitbard, Ori", "affiliation": "Jerusalem College of Technology (Lev Academic Center), Jerusalem, Israel"}
+  ],
+  "keywords": [
+    "proteomics",
+    "unique peptides",
+    "proteotypic peptides",
+    "mass spectrometry",
+    "tumour microbiome",
+    "mouse mammary tumour virus",
+    "epitope design"
+  ],
+  "related_identifiers": [
+    {"identifier": "PXD088689", "relation": "isSupplementTo", "scheme": "other", "resource_type": "dataset"},
+    {"identifier": "https://www.uniprot.org/", "relation": "isDerivedFrom", "scheme": "url"}
+  ],
+  "access_right": "open"
+}

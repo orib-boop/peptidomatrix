@@ -1,0 +1,110 @@
+group,organism,upid,filter,strain,fasta,uniprot_release,n_proteins
+human,Homo sapiens,UP000005640,reviewed:true,reference,fasta/UP000005640_rev.fasta,2026_04,20414
+mouse,Mus musculus,UP000000589,reviewed:true,reference,fasta/UP000000589_rev.fasta,2026_04,17279
+bacteria,Fusobacterium nucleatum,UP000241660,,Fusobacterium nucleatum subsp. nucleatum (strain ATCC 25586 / DSM 15643 / BCRC 10681 / CIP 101130 / JCM 8532 / KCTC 2640 / LMG 13131 / VPI 4355),fasta/UP000241660.fasta,2026_04,1962
+bacteria,Helicobacter pylori,UP000000429,,Helicobacter pylori (strain ATCC 700392 / 26695) (Campylobacter pylori),fasta/UP000000429.fasta,2026_04,1554
+bacteria,Helicobacter pylori,UP000001735,,Helicobacter pylori (strain DSM 105292 / G27),fasta/UP000001735.fasta,2026_04,1501
+bacteria,Bacteroides fragilis,UP000006731,,Bacteroides fragilis (strain ATCC 25285 / DSM 2151 / CCUG 4856 / JCM 11019 / LMG 10263 / NCTC 9343 / Onslow / VPI 2553 / EN-2),fasta/UP000006731.fasta,2026_04,4234
+bacteria,Escherichia coli,UP000000625,,Escherichia coli (strain K12),fasta/UP000000625.fasta,2026_04,4403
+bacteria,Escherichia coli,UP000000558,,Escherichia coli O157:H7,fasta/UP000000558.fasta,2026_04,5056
+bacteria,Escherichia coli,UP000000746,,Escherichia coli (strain 55989 / EAEC),fasta/UP000000746.fasta,2026_04,4797
+bacteria,Escherichia coli,UP000000747,,Escherichia coli O45:K1 (strain S88 / ExPEC),fasta/UP000000747.fasta,2026_04,4805
+bacteria,Escherichia coli,UP000001122,,Escherichia coli O139:H28 (strain E24377A / ETEC),fasta/UP000001122.fasta,2026_04,4915
+bacteria,Escherichia coli,UP000001410,,Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC),fasta/UP000001410.fasta,2026_04,5336
+bacteria,Escherichia coli,UP000008205,,Escherichia coli O127:H6 (strain E2348/69 / EPEC),fasta/UP000008205.fasta,2026_04,4594
+bacteria,Escherichia coli,UP000008216,,Escherichia coli O1:K1 / APEC,fasta/UP000008216.fasta,2026_04,4870
+bacteria,Escherichia coli,UP000008614,,Escherichia coli O83:H1 (strain NRG 857C / AIEC),fasta/UP000008614.fasta,2026_04,4575
+bacteria,Porphyromonas gingivalis,UP000000588,,Porphyromonas gingivalis (strain ATCC BAA-308 / W83),fasta/UP000000588.fasta,2026_04,1863
+bacteria,Porphyromonas gingivalis,UP000008842,,Porphyromonas gingivalis (strain ATCC 33277 / DSM 20709 / CIP 103683 / JCM 12257 / NCTC 11834 / 2561),fasta/UP000008842.fasta,2026_04,2022
+bacteria,Pseudomonas aeruginosa,UP000000653,,Pseudomonas aeruginosa (strain UCBPP-PA14),fasta/UP000000653.fasta,2026_04,5886
+bacteria,Pseudomonas aeruginosa,UP000002438,,Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1),fasta/UP000002438.fasta,2026_04,5563
+bacteria,Akkermansia muciniphila,UP000001031,,Akkermansia muciniphila (strain ATCC BAA-835 / DSM 22959 / JCM 33894 / BCRC 81048 / CCUG 64013 / CIP 107961 / Muc),fasta/UP000001031.fasta,2026_04,2137
+bacteria,Faecalibacterium prausnitzii,UP000008804,,Faecalibacterium prausnitzii L2-6,fasta/UP000008804.fasta,2026_04,2755
+bacteria,Faecalibacterium prausnitzii,UP000406184,,Faecalibacterium prausnitzii,fasta/UP000406184.fasta,2026_04,2822
+bacteria,Streptococcus mutans,UP000002512,,Streptococcus mutans serotype c (strain ATCC 700610 / UA159),fasta/UP000002512.fasta,2026_04,1953
+bacteria,Streptococcus gordonii,UP000001131,,Streptococcus gordonii (strain Challis / ATCC 35105 / BCRC 15272 / CH1 / DL1 / V288),fasta/UP000001131.fasta,2026_04,2050
+bacteria,Phocaeicola vulgatus,UP000002861,,Phocaeicola vulgatus (strain ATCC 8482 / DSM 1447 / JCM 5826 / CCUG 4940 / NBRC 14291 / NCTC 11154) (Bacteroides vulgatus),fasta/UP000002861.fasta,2026_04,3982
+bacteria,Phocaeicola vulgatus,UP000004219,,Phocaeicola vulgatus CL09T03C04,fasta/UP000004219.fasta,2026_04,3991
+bacteria,Segatella copri,UP000004477,,Segatella copri DSM 18205,fasta/UP000004477.fasta,2026_04,3331
+bacteria,Segatella copri,UP000384372,,Segatella copri,fasta/UP000384372.fasta,2026_04,2448
+bacteria,Segatella copri,UP001059704,,Segatella copri DSM 18205,fasta/UP001059704.fasta,2026_04,2606
+bacteria,Enterococcus faecalis,UP000001415,,Enterococcus faecalis (strain ATCC 700802 / V583),fasta/UP000001415.fasta,2026_04,3240
+bacteria,Enterococcus faecalis,UP000007027,,Enterococcus faecalis (strain ATCC 47077 / OG1RF),fasta/UP000007027.fasta,2026_04,2579
+bacteria,Clostridioides difficile,UP000001978,,Clostridioides difficile (strain 630) (Peptoclostridium difficile),fasta/UP000001978.fasta,2026_04,3762
+bacteria,Clostridioides difficile,UP000002070,,Clostridioides difficile (strain R20291) (Peptoclostridium difficile),fasta/UP000002070.fasta,2026_04,3505
+bacteria,Clostridioides difficile,UP001510562,,Clostridioides difficile ATCC 9689 = DSM 1296,fasta/UP001510562.fasta,2026_04,3846
+bacteria,Klebsiella pneumoniae,UP000000265,,Klebsiella pneumoniae subsp. pneumoniae (strain ATCC 700721 / MGH 78578),fasta/UP000000265.fasta,2026_04,5126
+bacteria,Klebsiella pneumoniae,UP000007841,,Klebsiella pneumoniae subsp. pneumoniae (strain HS11286),fasta/UP000007841.fasta,2026_04,5728
+bacteria,Klebsiella pneumoniae,UP000010106,,Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044,fasta/UP000010106.fasta,2026_04,5271
+bacteria,Klebsiella pneumoniae,UP000019183,,Klebsiella pneumoniae IS43,fasta/UP000019183.fasta,2026_04,5959
+bacteria,Klebsiella pneumoniae,UP000255382,,Klebsiella pneumoniae subsp. ozaenae,fasta/UP000255382.fasta,2026_04,6726
+bacteria,Ruminococcus bromii,UP000233425,,Ruminococcus bromii,fasta/UP000233425.fasta,2026_04,1926
+bacteria,Ruminococcus bromii,UP001056693,,Ruminococcus bromii,fasta/UP001056693.fasta,2026_04,2291
+bacteria,Treponema denticola,UP000008212,,Treponema denticola (strain ATCC 35405 / DSM 14222 / CIP 103919 / JCM 8153 / KCTC 15104),fasta/UP000008212.fasta,2026_04,2753
+bacteria,Tannerella forsythia,UP000005436,,Tannerella forsythia (strain ATCC 43037 / JCM 10827 / CCUG 21028 A / KCTC 5666 / FDC 338) (Bacteroides forsythus),fasta/UP000005436.fasta,2026_04,2978
+bacteria,Streptococcus gallolyticus,UP000183629,,Streptococcus gallolyticus,fasta/UP000183629.fasta,2026_04,2316
+bacteria,Parvimonas micra,UP000031386,,Parvimonas micra,fasta/UP000031386.fasta,2026_04,1418
+bacteria,Peptostreptococcus anaerobius,UP000004206,,Peptostreptococcus anaerobius 653-L,fasta/UP000004206.fasta,2026_04,1871
+bacteria,Salmonella enterica,UP000001014,,Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720),fasta/UP000001014.fasta,2026_04,4533
+bacteria,Salmonella enterica,UP000002084,,Salmonella arizonae (strain ATCC BAA-731 / CDC346-86 / RSK2980),fasta/UP000002084.fasta,2026_04,4500
+bacteria,Salmonella enterica,UP000002670,,Salmonella typhi,fasta/UP000002670.fasta,2026_04,4293
+bacteria,Salmonella enterica,UP000002695,,Salmonella typhimurium (strain 14028s / SGSC 2262),fasta/UP000002695.fasta,2026_04,5369
+bacteria,Salmonella enterica,UP000008962,,Salmonella typhimurium (strain SL1344),fasta/UP000008962.fasta,2026_04,4659
+bacteria,Salmonella enterica,UP000248731,,Salmonella enterica subsp. arizonae,fasta/UP000248731.fasta,2026_04,5445
+bacteria,Salmonella enterica,UP000298196,,Salmonella enterica subsp. enterica serovar Poona,fasta/UP000298196.fasta,2026_04,5880
+bacteria,Chlamydia trachomatis,UP000000431,,Chlamydia trachomatis serovar D (strain ATCC VR-885 / DSM 19411 / UW-3/Cx),fasta/UP000000431.fasta,2026_04,895
+bacteria,Chlamydia trachomatis,UP000002532,,Chlamydia trachomatis serovar A (strain ATCC VR-571B / DSM 19440 / HAR-13),fasta/UP000002532.fasta,2026_04,917
+viruses,HPV16,UP000009251,,Human papillomavirus type 16,fasta/UP000009251.fasta,2026_04,9
+viruses,HPV18,UP000009109,,Human papillomavirus type 18,fasta/UP000009109.fasta,2026_04,9
+viruses,Hepatitis B virus,UP000007407,,Hepatitis B virus genotype G (isolate IG29227/2000) (HBV-G),fasta/UP000007407.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000007916,,Hepatitis B virus genotype B/C subtype adw (isolate Okinawa/pODW282/1998) (HBV-B),fasta/UP000007916.fasta,2026_04,5
+viruses,Hepatitis B virus,UP000007930,,Hepatitis B virus genotype D subtype ayw (isolate France/Tiollais/1979) (HBV-D),fasta/UP000007930.fasta,2026_04,7
+viruses,Hepatitis B virus,UP000008591,,Hepatitis B virus genotype C subtype ayr (isolate Human/Japan/Okamoto/-) (HBV-C),fasta/UP000008591.fasta,2026_04,5
+viruses,Hepatitis B virus,UP000008766,,Hepatitis B virus genotype A2 subtype adw2 (strain Rutter 1979) (HBV-A),fasta/UP000008766.fasta,2026_04,5
+viruses,Hepatitis B virus,UP000001182,,Hepatitis B virus genotype H subtype adw4 (isolate Nicaragua/1853Nic/1997) (HBV-H),fasta/UP000001182.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000102574,,Hepatitis B virus (HBV),fasta/UP000102574.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000129313,,Hepatitis B virus (HBV),fasta/UP000129313.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000145178,,hepatitis B virus genotype C,fasta/UP000145178.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000153224,,Hepatitis B virus (HBV),fasta/UP000153224.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000156805,,Hepatitis B virus (HBV),fasta/UP000156805.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000165824,,Hepatitis B virus (HBV),fasta/UP000165824.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000165092,,hepatitis B virus genotype I,fasta/UP000165092.fasta,2026_04,7
+viruses,Hepatitis B virus,UP000173599,,hepatitis B virus genotype J,fasta/UP000173599.fasta,2026_04,5
+viruses,Hepatitis B virus,UP000244343,,Hepatitis B virus (HBV),fasta/UP000244343.fasta,2026_04,4
+viruses,Hepatitis B virus,UP000244692,,Hepatitis B virus (HBV),fasta/UP000244692.fasta,2026_04,4
+viruses,Epstein-Barr virus,UP000153037,,Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4),fasta/UP000153037.fasta,2026_04,92
+viruses,Epstein-Barr virus,UP000007639,,Epstein-Barr virus (strain AG876) (HHV-4) (Human herpesvirus 4),fasta/UP000007639.fasta,2026_04,79
+viruses,KSHV (HHV-8),UP000000942,,Human herpesvirus 8 type P (isolate GK18) (HHV-8) (Kaposi's sarcoma-associated herpesvirus),fasta/UP000000942.fasta,2026_04,85
+viruses,HTLV-1,UP000001061,,Human T-cell leukemia virus 1 (isolate Caribbea HS-35 subtype A) (HTLV-1),fasta/UP000001061.fasta,2026_04,9
+viruses,Merkel cell polyomavirus,UP000170366,,Merkel cell polyomavirus (MCPyV),fasta/UP000170366.fasta,2026_04,4
+viruses,HIV-1,UP000002241,,Human immunodeficiency virus type 1 group M subtype B (isolate HXB2) (HIV-1),fasta/UP000002241.fasta,2026_04,9
+viruses,HIV-1,UP000007420,,Human immunodeficiency virus type 1 group N (isolate YBF30) (HIV-1),fasta/UP000007420.fasta,2026_04,9
+viruses,HIV-1,UP000007689,,Human immunodeficiency virus type 1 group O (isolate ANT70) (HIV-1),fasta/UP000007689.fasta,2026_04,9
+viruses,HIV-1,UP000105453,,Human immunodeficiency virus type 1 group M subtype B (isolate HXB2) (HIV-1),fasta/UP000105453.fasta,2026_04,9
+viruses,HIV-1,UP000134285,,Human immunodeficiency virus type 1 group M subtype A (isolate U455) (HIV-1),fasta/UP000134285.fasta,2026_04,6
+viruses,HIV-1,UP000107373,,HIV-1 CRF03_AB,fasta/UP000107373.fasta,2026_04,9
+viruses,Hepatitis C virus,UP000000518,,Hepatitis C virus genotype 1a (isolate H77) (HCV),fasta/UP000000518.fasta,2026_04,2
+viruses,Hepatitis C virus,UP000002672,,Hepatitis C virus genotype 3a (isolate NZL1) (HCV),fasta/UP000002672.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000002692,,Hepatitis C virus genotype 3k (isolate JK049) (HCV),fasta/UP000002692.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000007410,,Hepatitis C virus genotype 1a (isolate 1) (HCV),fasta/UP000007410.fasta,2026_04,2
+viruses,Hepatitis C virus,UP000007416,,Hepatitis C virus genotype 6a (isolate EUHK2) (HCV),fasta/UP000007416.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000007536,,Hepatitis C virus genotype 5a (isolate EUH1480) (HCV),fasta/UP000007536.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000008095,,Hepatitis C virus genotype 1b (isolate Japanese) (HCV),fasta/UP000008095.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000008097,,Hepatitis C virus genotype 6g (isolate JK046) (HCV),fasta/UP000008097.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000111415,,Hepatitis C virus genotype 4a (isolate ED43) (HCV),fasta/UP000111415.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000127105,,Hepatitis C virus genotype 7a (isolate QC69) (HCV),fasta/UP000127105.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000002680,,Hepatitis C virus genotype 2b (isolate HC-J8) (HCV),fasta/UP000002680.fasta,2026_04,1
+viruses,Hepatitis C virus,UP000002682,,Hepatitis C virus genotype 2a (isolate HC-J6) (HCV),fasta/UP000002682.fasta,2026_04,1
+viruses,HPV31,UP000009116,,Human papillomavirus 31,fasta/UP000009116.fasta,2026_04,9
+viruses,HPV33,UP000009118,,Human papillomavirus 33,fasta/UP000009118.fasta,2026_04,9
+viruses,HPV35,UP000007711,,Human papillomavirus 35,fasta/UP000007711.fasta,2026_04,6
+viruses,HPV39,UP000009120,,Human papillomavirus 39,fasta/UP000009120.fasta,2026_04,9
+viruses,HPV45,UP000008695,,Human papillomavirus 45,fasta/UP000008695.fasta,2026_04,6
+viruses,HPV51,UP000009125,,Human papillomavirus 51,fasta/UP000009125.fasta,2026_04,9
+viruses,HPV52,UP000008692,,Human papillomavirus 52,fasta/UP000008692.fasta,2026_04,6
+viruses,HPV56,UP000007666,,Human papillomavirus 56,fasta/UP000007666.fasta,2026_04,5
+viruses,HPV58,UP000007668,,Human papillomavirus 58,fasta/UP000007668.fasta,2026_04,9
+viruses,HPV59,UP000149637,,Human papillomavirus 59,fasta/UP000149637.fasta,2026_04,8
+viruses,MMTV,UP000203593,,Mouse mammary tumor virus (MMTV),fasta/UP000203593.fasta,2026_04,5
+viruses,MMTV,UP000006540,,Mouse mammary tumor virus (strain C3H) (MMTV),fasta/UP000006540.fasta,2026_04,5
+viruses,MMTV,UP000228400,,Mouse mammary tumor virus (strain BR6) (MMTV),fasta/UP000228400.fasta,2026_04,5
