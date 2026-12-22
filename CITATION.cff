@@ -9,12 +9,13 @@ abstract: >-
   reference proteome including TrEMBL. Built from UniProt release 2026_04.
 type: software
 authors:
-  - given-names: Oriya
-    family-names: Demlich
-    affiliation: "Jerusalem College of Technology (Lev Academic Center), Jerusalem, Israel"
   - given-names: Ori
     family-names: Braitbard
     affiliation: "Jerusalem College of Technology (Lev Academic Center), Jerusalem, Israel"
+    orcid: "https://orcid.org/0000-0001-7261-2549"
+  - given-names: Jacob
+    family-names: Hochman
+    orcid: "https://orcid.org/0000-0003-4203-3276"
 license: MIT
 repository-code: "https://github.com/orib-boop/peptidomatrix"
 keywords:
