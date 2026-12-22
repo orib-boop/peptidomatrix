@@ -25,10 +25,9 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "PXD088689",
+      "identifier": "https://www.ebi.ac.uk/pride/archive/projects/PXD088689",
       "relation": "isSupplementTo",
-      "scheme": "other",
-      "resource_type": "dataset"
+      "scheme": "url"
     },
     {
       "identifier": "https://www.uniprot.org/",
